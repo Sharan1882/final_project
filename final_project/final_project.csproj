@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{39B54A46-A29E-4374-AEB7-A0359CBC155D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>final_project</RootNamespace>
+    <AssemblyName>final_project</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>house_hand3_NbM_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AForge">
+      <HintPath>..\..\..\C# cammer application resource dll\AForge.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video">
+      <HintPath>..\..\..\C# cammer application resource dll\AForge.Video.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video.DirectShow">
+      <HintPath>..\..\..\C# cammer application resource dll\AForge.Video.DirectShow.dll</HintPath>
+    </Reference>
+    <Reference Include="DarrenLee.Media">
+      <HintPath>..\..\..\C# cammer application resource dll\DarrenLee.Media.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashScreen.Designer.cs">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreen.resx">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="webpage\css\font-awesome\webfonts\fa-brands-400.eot" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-brands-400.svg" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-brands-400.ttf" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-brands-400.woff" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-brands-400.woff2" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-regular-400.eot" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-regular-400.svg" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-regular-400.ttf" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-regular-400.woff" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-regular-400.woff2" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-solid-900.eot" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-solid-900.svg" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-solid-900.ttf" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-solid-900.woff" />
+    <None Include="webpage\css\font-awesome\webfonts\fa-solid-900.woff2" />
+    <None Include="webpage\css\micons\fonts\icomoon.eot" />
+    <None Include="webpage\css\micons\fonts\icomoon.svg" />
+    <None Include="webpage\css\micons\fonts\icomoon.ttf" />
+    <None Include="webpage\css\micons\fonts\icomoon.woff" />
+    <None Include="webpage\image2\icons\icon-arrow-down.svg" />
+    <None Include="webpage\image2\icons\icon-arrow-up.svg" />
+    <None Include="webpage\image2\icons\icon-mail.svg" />
+    <None Include="webpage\image2\icons\icon-play-black.svg" />
+    <None Include="webpage\image2\icons\icon-play.svg" />
+    <None Include="webpage\images\icons\icon-arrow-down.svg" />
+    <None Include="webpage\images\icons\icon-arrow-up.svg" />
+    <None Include="webpage\images\icons\icon-mail.svg" />
+    <None Include="webpage\images\icons\icon-play-black.svg" />
+    <None Include="webpage\images\icons\icon-play.svg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\36185-2002.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\afternoon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\evening2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\morning2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nignt2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\camera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\house-hand1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clock-settings-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\off.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\play.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Smart_hand2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dooralarm.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\compport.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="house_hand3_NbM_icon.ico" />
+    <Content Include="webpage\css\base.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-brands.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-brands.min.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-regular.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-regular.min.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-solid.css" />
+    <Content Include="webpage\css\font-awesome\css\fa-solid.min.css" />
+    <Content Include="webpage\css\font-awesome\css\fontawesome-all.css" />
+    <Content Include="webpage\css\font-awesome\css\fontawesome-all.min.css" />
+    <Content Include="webpage\css\font-awesome\css\fontawesome.css" />
+    <Content Include="webpage\css\font-awesome\css\fontawesome.min.css" />
+    <Content Include="webpage\css\main.css" />
+    <Content Include="webpage\css\micons\micons.css" />
+    <Content Include="webpage\css\vendor.css" />
+    <Content Include="webpage\home.html" />
+    <Content Include="webpage\house_hand3_NbM_icon.ico" />
+    <Content Include="webpage\image2\house-hand.png" />
+    <Content Include="webpage\image2\house-hand1.png" />
+    <Content Include="webpage\image2\house-hand2.png" />
+    <Content Include="webpage\image2\house-hand3.png" />
+    <Content Include="webpage\image2\house_hand3_Fov_icon.ico" />
+    <Content Include="webpage\image2\house_hand3_NbM_icon.ico" />
+    <Content Include="webpage\image2\jacada-internet-of-things-diagram-300x158.png" />
+    <Content Include="webpage\image2\make.png" />
+    <Content Include="webpage\image2\sharthand.png" />
+    <Content Include="webpage\image2\Smart_hand.png" />
+    <Content Include="webpage\image2\Smart_hand2.png" />
+    <Content Include="webpage\image2\video-bg-2400.jpg" />
+    <Content Include="webpage\images\video-bg-2400.jpg" />
+    <Content Include="webpage\js\jquery-3.2.1.min.js" />
+    <Content Include="webpage\js\main.js" />
+    <Content Include="webpage\js\modernizr.js" />
+    <Content Include="webpage\js\pace.min.js" />
+    <Content Include="webpage\js\plugins.js" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

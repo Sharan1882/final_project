@@ -1,0 +1,54 @@
+c:\users\s\documents\visual studio 2013\Projects\final_project\final_project\bin\Debug\final_project.exe.config
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.csprojResolveAssemblyReference.cache
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.Main.resources
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.csproj.GenerateResource.Cache
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\bin\Debug\final_project.exe
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\bin\Debug\final_project.pdb
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.Properties.Resources.resources
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.exe
+C:\Users\S\documents\visual studio 2013\Projects\final_project\final_project\obj\Debug\final_project.pdb
+D:\HND\final_project\final_project\bin\Debug\final_project.exe.config
+D:\HND\final_project\final_project\obj\Debug\final_project.exe
+D:\HND\final_project\final_project\obj\Debug\final_project.pdb
+D:\HND\final_project\final_project\obj\Debug\final_project.csprojResolveAssemblyReference.cache
+D:\HND\final_project\final_project\obj\Debug\final_project.Main.resources
+D:\HND\final_project\final_project\obj\Debug\final_project.csproj.GenerateResource.Cache
+D:\HND\final_project\final_project\obj\Debug\final_project.Properties.Resources.resources
+D:\HND\final_project\final_project\bin\Debug\final_project.exe
+D:\HND\final_project\final_project\bin\Debug\final_project.pdb
+D:\HND\final_project\final_project\bin\Debug\AForge.dll
+D:\HND\final_project\final_project\bin\Debug\AForge.Video.DirectShow.dll
+D:\HND\final_project\final_project\bin\Debug\AForge.Video.dll
+D:\HND\final_project\final_project\obj\Debug\final_project.SplashScreen.resources
+D:\HND\HND_Final_Project\final_project\final_project\bin\Debug\final_project.exe.config
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.exe
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.pdb
+D:\HND\HND_Final_Project\final_project\final_project\bin\Debug\final_project.exe
+D:\HND\HND_Final_Project\final_project\final_project\bin\Debug\final_project.pdb
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.csprojResolveAssemblyReference.cache
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.Main.resources
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.Properties.Resources.resources
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.SplashScreen.resources
+D:\HND\HND_Final_Project\final_project\final_project\obj\Debug\final_project.csproj.GenerateResource.Cache
+D:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.exe.config
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.exe
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.pdb
+D:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.exe
+D:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.pdb
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csprojResolveAssemblyReference.cache
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.Main.resources
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.Properties.Resources.resources
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.SplashScreen.resources
+D:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csproj.GenerateResource.Cache
+F:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.exe.config
+F:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.exe
+F:\HND\Final_Project\final_project\final_project\bin\Debug\final_project.pdb
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csproj.AssemblyReference.cache
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.Main.resources
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.Properties.Resources.resources
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.SplashScreen.resources
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csproj.GenerateResource.cache
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csproj.CoreCompileInputs.cache
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.csproj.CopyComplete
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.exe
+F:\HND\Final_Project\final_project\final_project\obj\Debug\final_project.pdb
